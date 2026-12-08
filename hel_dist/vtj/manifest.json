@@ -1,0 +1,14 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-wms",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Wms",
+  "assetsLibrary": "MeltCompsVue3WmsMaterial",
+  "components": [
+    "WmsInventoryGrid",
+    "WmsInboundTask"
+  ],
+  "material": "a3d1f53888f3fde3/material.js",
+  "hel": "a3d1f53888f3fde3/hel.js",
+  "umd": "a3d1f53888f3fde3/umd.js"
+}

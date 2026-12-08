@@ -1,0 +1,82 @@
+{
+  "app": {
+    "name": "comps-vue3-wms",
+    "app_group_name": "comps-vue3-wms",
+    "git_repo_url": "",
+    "online_version": "2026.12.8-2",
+    "build_version": "2026.12.8-2",
+    "platform": "unpkg",
+    "create_at": "2026-12-08T18:20:13.463Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "comps-vue3-wms",
+    "sub_app_version": "comps-vue3-wms@2026.12.8-2",
+    "version_tag": "2026.12.8-2",
+    "src_map": {
+      "webDirPath": "",
+      "htmlIndexSrc": "https://melt-js.github.io/comps-vue3-wms/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/index-mMc_Re8D.js",
+        "https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/preload-helper-CoyRuUmQ.js",
+        "https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/shared-runtime-DjE4ckUc.js",
+        "https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/vendor-Dgk8SOGf.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/index-mMc_Re8D.js",
+            "type": "module",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/preload-helper-CoyRuUmQ.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/vendor-Dgk8SOGf.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/shared-runtime-DjE4ckUc.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        }
+      ],
+      "bodyAssetList": [],
+      "otherSrcList": [
+        "https://melt-js.github.io/comps-vue3-wms/hel_dist/index.html"
+      ],
+      "srvModSrcList": [],
+      "srvModSrcIndex": ""
+    },
+    "html_content": "<!doctype html>\n<html lang=\"zh-CN\" class=\"hel-standalone\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>comps-vue3-wms</title>\n    <script data-helappend=\"0\" src=\"https://unpkg.com/vue@3.5.45/dist/vue.global.prod.js\"></script>\n    <script type=\"module\" crossorigin src=\"https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/index-mMc_Re8D.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/preload-helper-CoyRuUmQ.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/vendor-Dgk8SOGf.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-wms/hel_dist/assets/shared-runtime-DjE4ckUc.js\">\n    </head>\n  <body>\n    <div id=\"comps-vue3-wms-demo\"></div>\n  </body>\n</html>\n",
+    "create_at": "2026-12-08T18:20:13.463Z",
+    "desc": "this version meta is created by hel-dev-utils@5.4.3"
+  }
+}
